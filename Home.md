@@ -35,3 +35,10 @@ J. M. Górriz et al. (2025). *Statistical Agnostic Regression: A machine learnin
 - **SAR Regression:** Apply Support Vector Regression with advanced generalization bounds.
 - **Sample Size Analysis:** Empirically evaluate how sample size influences model statistics.
 - **Plotting Utilities:** Visualize loss, threshold, power, p-value, and coefficients as functions of sample size.
+
+
+# 📚 Contenido
+
+1. [Home](Home)
+2. [Installation](Installation)
+3. [Getting Started](Getting Started)
